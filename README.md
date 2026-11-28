@@ -1,4 +1,4 @@
-Building great things in Africa!
+Building great things in Africa! Founder and CEO of Niara Ventures.
 
 
 <!---
